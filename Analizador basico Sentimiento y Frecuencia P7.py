@@ -39,8 +39,8 @@ for r in resenas:
     lista_palabras = texto.split()
     palabras.append(lista_palabras)
 
-print (palabras)
-print (lista_palabras)    
+print(palabras)
+print(lista_palabras)    
 
 clasificaciones = []
 for lista_palabras in palabras:
