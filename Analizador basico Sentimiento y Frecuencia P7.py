@@ -53,12 +53,14 @@ for lista_palabras in palabras:
         elif p in palabras_negativas:
             neg += 1
 
-        if pos > neg:
+    if pos > neg:
             clasificaciones.append("Positivas")
-        elif neg > pos:
+    elif neg > pos:
             clasificaciones.append("Negativas")
-        else:
+    else:
             clasificaciones.append("Neutral")
+
+    print(len(clasificaciones))
 
 
 
